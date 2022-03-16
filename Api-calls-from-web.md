@@ -18,7 +18,7 @@
 
  - HEADER:
 ```json
-sample
+null
 ```
  - BODY:
 ```json
