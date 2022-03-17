@@ -137,7 +137,7 @@ null
 ### Get user videos
 
  - METHOD & URL : 
-<br>**GET** http://localhost:5069/api/videos/user/6231ea9f08f94f430f383b28
+<br>**GET** http://localhost:5069/api/videos/user/:uid
 
  - HEADER: 
 ```json
@@ -222,7 +222,7 @@ null
 ### Update video
 
  - METHOD & URL : 
-<br>**PATCH** http://localhost:5069/api/videos/6231f2371c2c8935c218195d
+<br>**PATCH** http://localhost:5069/api/videos/:vid
 
  - HEADER: 
 ```json
@@ -257,7 +257,7 @@ null
 ### Delete video
 
  - METHOD & URL : 
-<br>**DELETE** http://localhost:5069/api/videos/622999bfca8da97c670fbcfe
+<br>**DELETE** http://localhost:5069/api/videos/:vid
 
  - HEADER: 
 ```json
