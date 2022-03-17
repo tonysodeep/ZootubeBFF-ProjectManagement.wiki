@@ -222,7 +222,7 @@ null
 ### Update video
 
  - METHOD & URL : 
-<br>**PATCH** http://localhost:5069/api/videos/622999b1ca8da97c670fbcf9
+<br>**PATCH** http://localhost:5069/api/videos/6231f2371c2c8935c218195d
 
  - HEADER: 
 ```json
