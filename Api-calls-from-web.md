@@ -231,13 +231,27 @@ null
  - BODY:
 ```json
 {
-    "title": "Cat playing pinano supper cute",
-    "description":"this is update description"
+    "title": "title",
+    "description":"description"
 }
 ```
  - SAMPLE RESPONSE BODY:
 ```json
-
+{
+    "updatedVideo": {
+        "resource": {
+            "imageUrl": "uploads\\images\\7d76a058-643e-41b2-ae2a-1e00782a7403.jpeg",
+            "videoUrl": "https://www.youtube.com/watch?v=Pv7JKxRd7jo"
+        },
+        "_id": "6231f2371c2c8935c218195d",
+        "title": "Cat playing pinano supper cute",
+        "description": "this is update description",
+        "createdDate": 1647440324034,
+        "creator": "6231ea9f08f94f430f383b28",
+        "__v": 0,
+        "id": "6231f2371c2c8935c218195d"
+    }
+}
 ```
 
 ### Delete video
